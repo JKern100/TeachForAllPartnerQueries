@@ -1,0 +1,52 @@
+{
+  "title": "Sample Teach For All Deck",
+  "footer": "Teach For All — Sample Deck — 2026",
+  "auto_page_numbers": true,
+  "slides": [
+    {"layout": "title", "title": "Collective leadership for every child",
+     "subtitle": "How the Teach For All network is shaping the next decade",
+     "date": "May 2026"},
+    {"layout": "table_of_contents", "title": "Table of contents",
+     "entries": [
+        {"label": "Where we are today", "page": 3},
+        {"label": "What we are learning", "page": 8},
+        {"label": "Where we are headed",  "page": 14},
+        {"label": "How you can help",     "page": 20}
+     ]},
+    {"layout": "section_divider", "title": "Where we are today"},
+    {"layout": "one_column", "title": "Our shared purpose",
+     "bullets": [
+        "Develop collective leadership so all children can fulfill their potential",
+        "Work in deep partnership with students, families, and communities",
+        "Learn from one another across borders and contexts",
+        "Make sustainable, locally rooted, and globally informed change"
+     ]},
+    {"layout": "two_column", "title": "Two sides of the same work",
+     "left": {"heading": "Locally rooted",
+              "bullets": ["Partners lead within their own contexts",
+                          "Solutions reflect community needs and assets",
+                          "Programs are designed with local educators"]},
+     "right": {"heading": "Globally informed",
+               "bullets": ["Insights flow across the network",
+                           "Shared tools accelerate progress",
+                           "Partners learn from one another's successes"]}},
+    {"layout": "numbers", "title": "By the numbers",
+     "items": [
+        {"number": "60+",  "text": "network partners spanning every region"},
+        {"number": "150k", "text": "alumni driving change in education and beyond"},
+        {"number": "25M+", "text": "students reached by network partners since 2007"}
+     ]},
+    {"layout": "quote",
+     "quote": "We make more progress when we learn from each other.",
+     "attribution": "Teach For All core message"},
+    {"layout": "three_column", "title": "How we work",
+     "columns": [
+        {"heading": "Acquiring support",  "body": "Securing financial and non-financial backing for partners."},
+        {"heading": "Building champions", "body": "Enlisting lifelong advocates of the mission."},
+        {"heading": "Building brand",     "body": "Elevating impact through strategic partnerships."}
+     ]},
+    {"layout": "thank_you", "title": "Thank you",
+     "url": "TeachForAll.org",
+     "body": "Questions? Reach out to your regional team."}
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Teach For Portugal: Strategic placement",
+  "subtitle": "Context, challenges, and opportunities (2024–2026)",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Executive summary",
+      "content": [
+        { "para": "Teach For Portugal sits at a pivotal crossroads. As part of its scaling plans, the partner is transitioning from a co-teaching–dominant model to a roughly even split between co-teaching and single teaching. The shift aims to ease the heavy financial load of paying fellow salaries, reduce barriers to scale, and give fellows a single-teacher experience that positions them as future leaders in school administration and public policy. The transition has introduced real friction in recruitment, fellow retention, and political navigation — the substance of this briefing." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The legislative and historical landscape",
+      "content": [
+        { "para": "To understand the current placement context, we need to look at how teacher certification in Portugal has evolved over the last decade." },
+        { "subheading": "2014–2021: the era of surplus and rigidity",
+          "bullets": [
+            "The system was characterized by a perceived surplus of teachers and high barriers to entry.",
+            { "lead": "Habilitação Profissional:", "text": "a strict requirement for a specialized Master's in Teaching (Mestrado em Ensino)." },
+            "TFP relied on co-teaching as a \"foot in the door,\" because fellows often lacked the legal standing to lead classrooms solo."
+          ]
+        },
+        { "subheading": "2023–present: the shortage crisis and opening",
+          "bullets": [
+            { "lead": "Decreto-Lei n.º 80-B/2023:", "text": "in response to a national teacher shortage, the Ministry of Education lowered the ECTS (credit) requirements for Habilitação Própria (Own Qualification)." },
+            { "lead": "Opportunity:", "text": "this change is the primary unlock for TFP's single-teaching strategy, letting fellows with relevant degrees lead classrooms legally in high-need areas." }
+          ]
+        },
+        { "subheading": "Future expectations (2025+)",
+          "bullets": [
+            "Continued reliance on \"temporary\" hires as the retirement wave of veteran teachers peaks.",
+            "Increased pressure for professionalization pathways — TFP's university partnerships are critical to ensure fellows eventually gain full professional certification."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The placement models: a comparative analysis",
+      "content": [
+        { "para": "The two placement models differ across sustainability, fellow role, key challenges, and strategic value." }
+      ]
+    },
+    {
+      "type": "table",
+      "headers": ["Feature", "Co-teaching (support model)", "Single teaching (lead model)"],
+      "rows": [
+        ["Sustainability", "Low: high cost, difficult to scale.", "High: lower cost; fills critical gaps in the public system."],
+        ["Fellow role", "Collaborative; negotiating space with a veteran teacher.", "Full autonomy; responsible for content and grades."],
+        ["Key challenge", "Role ambiguity and limited accountability.", "Placement uncertainty, isolation, and high workload/stress."],
+        ["Strategic value", "Unique collaboration; retains non-teaching talent.", "Essential for school-leadership development and TFAll UP alignment."]
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Identification of friction points",
+      "content": [
+        { "para": "In 2025 the partner piloted its first single-teacher programme, originally targeting thirty fellows and quickly revising the target to ten. The revision reflected genuine operational friction in recruitment and candidate retention rather than a failure of ambition." },
+        { "subheading": "A. Recruitment bottlenecks",
+          "bullets": [
+            { "lead": "Eligibility confusion:", "text": "the criteria for Habilitação Própria are complex and poorly communicated by the Ministry. Candidates often can't tell whether they qualify without paying for specific university documents, creating a high barrier to entry." },
+            { "lead": "Personalization vs. volume:", "text": "broad marketing is ineffective for single teaching. Recruitment needs a pioneer approach — one-on-one cultivation and referrals — much like the organization's first generation." },
+            { "lead": "Geographic resistance:", "text": "candidates are highly concentrated in Porto and Lisbon. Recruiting for peripheral or rural regions, where the need is greatest, often produces a significant funnel drop once Porto and Lisbon slots are filled." }
+          ]
+        },
+        { "subheading": "B. The \"faith-based\" placement risk",
+          "bullets": [
+            { "lead": "The Red Zone:", "text": "unlike co-teachers, single-teaching candidates have no job guarantee until the public-school hiring cycle concludes. This Red Zone (September to October) leaves candidates in financial and professional limbo, relying entirely on trust in TFP." },
+            { "lead": "Dropout rates:", "text": "data shows a higher dropout rate among non-certified candidates during the Summer Academy, with a reality shock about the rigor of the training compared to traditional pedagogical courses." },
+            { "lead": "Cultivation burden:", "text": "to offset the lack of a formal contract, TFP must invest heavily in emotional stickiness and high-touch support to keep candidates from accepting other offers during the waiting period." }
+          ]
+        },
+        { "subheading": "C. The expectation gap (the \"leaky pipeline\")" },
+        { "para": "Fellows who leave the program often cite a disconnect between the idealistic recruitment message and the gritty school reality." },
+        { "bullets": [
+            { "lead": "The \"fight\" for space:", "text": "in co-teaching, fellows spend significant energy negotiating with veteran teachers who may resist change." },
+            { "lead": "Support perception:", "text": "departing fellows reported a lower understanding of the support available, suggesting a communication breakdown during high-stress periods." }
+          ]
+        },
+        { "subheading": "D. Co-teaching operational barriers",
+          "bullets": [
+            { "lead": "Scheduling:", "text": "veteran teachers and fellows have misaligned schedules, preventing joint training." },
+            { "lead": "Lack of belonging:", "text": "veteran teachers often feel the program is \"for the fellows,\" leading to low investment in the co-teaching relationship." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Strategic opportunities and levers for scale",
+      "content": [
+        { "para": "TFP is considering or actively planning several initiatives to remove some of the barriers it faces." },
+        { "subheading": "I. Unlocking the public sector (political strategy)",
+          "bullets": [
+            { "lead": "Lobbying and advocacy:", "text": "TFP is considering hiring a dedicated public-sector lead to engage with syndicates (unions). Reducing union pressure on the Ministry could secure more stable placement pathways." },
+            { "lead": "Systemic relevance:", "text": "offering external teacher training and PR helps position TFP as a partner to the Ministry, not just an outsider." }
+          ]
+        },
+        { "subheading": "II. University partnerships",
+          "bullets": [
+            { "lead": "PBS (Porto Business School) pilot:", "text": "creates a prestigious pathway into public policy and school administration, making the program attractive to high-potential candidates." },
+            { "lead": "Summer Academy certification:", "text": "earning continuous-training hours for existing teachers gives TFP immediate credibility and builds relationships with veteran educators." }
+          ]
+        },
+        { "subheading": "III. Recruitment 2.0: managing the \"reality shock\"",
+          "bullets": [
+            { "lead": "Radical transparency:", "text": "recruitment must be much clearer about relocation, the difficulty of working alone, and the need for proactive space-fighting in schools." },
+            { "lead": "Hybrid recruitment:", "text": "recruiting for Teach For Portugal first, then assigning the model (co vs. single) based on competency and regional need, provides operational flexibility." }
+          ]
+        }
+      ]
+    }
+  ]
+}

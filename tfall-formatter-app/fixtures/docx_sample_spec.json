@@ -1,0 +1,30 @@
+{
+  "title": "Spreading Innovation Through Technology",
+  "subtitle": "Learning Experiences series",
+  "blocks": [
+    { "type": "section", "heading": "Overview",
+      "content": [ { "para": "This learning experience explores how network partners adopt and spread useful technology platforms. It draws on practices from across the global network to show what helps innovation travel between teams and contexts." } ] },
+    { "type": "section", "heading": "Key Takeaways",
+      "content": [ { "bullets": [
+          { "lead": "Pick a small, shared toolset.", "text": "Choose a focused set of platforms everyone uses, and have senior leaders visibly champion them." },
+          { "lead": "Create moments to learn together.", "text": "Use gatherings and virtual learning loops to accelerate how innovation spreads." },
+          { "lead": "Make adoption easy.", "text": "Reduce friction so the helpful path is also the default path." }
+      ]} ] },
+    { "type": "section", "heading": "Best practices",
+      "content": [
+        { "subheading": "Champion a focused toolset", "para": "Pick a small set of technology platforms that everyone must use, and ensure senior leaders champion them." },
+        { "subheading": "Use gatherings to spread innovation", "para": "Technology gatherings accelerate the spread of innovation. For example, our Global Learning Lab hosts virtual learning loops." },
+        { "subheading": "Standardize where it counts", "para": "Agree on shared platforms for the work that benefits most from consistency." }
+      ] },
+    { "type": "callout", "heading": "Next steps",
+      "content": [ { "para": "Identify one platform your team could standardize on this quarter, and name a senior leader to champion it." } ] },
+    { "type": "panel", "style": "light", "heading": "Resources",
+      "content": [ { "bullets": [ "Global Learning Lab virtual learning loops", "Network technology onboarding guide", "Platform adoption checklist" ] } ] },
+    { "type": "table", "headers": ["Platform", "Adoption", "Teams"],
+      "rows": [ ["Shared chat", "82%", "14"], ["Knowledge base", "67%", "11"], ["Learning loops", "54%", "9"] ] },
+    { "type": "panel", "style": "bar", "heading": "Featured Text",
+      "content": [ { "para": "When senior leaders model the use of a shared platform, adoption across teams rises quickly and stays high." } ] },
+    { "type": "quote", "text": "One day, all children will have the opportunity to attain an excellent education.",
+      "name": "Wendy Kopp", "role": "CEO and Co-founder, Teach For All" }
+  ]
+}

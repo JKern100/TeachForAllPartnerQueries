@@ -1,0 +1,58 @@
+{
+  "source": "Teach For All Brand Book + official Google Slides template",
+  "slide_dimensions": {"width_inches": 10, "height_inches": 7.5, "aspect": "4:3"},
+  "margins_inches": {"left": 0.5, "right": 0.5, "top": 0.4, "bottom": 0.4},
+  "colors": {
+    "primary": {
+      "dark_grey": "#4D4D4D", "grey": "#9B9E8F", "black": "#000000"
+    },
+    "accent": {
+      "orange": "#DC9951", "teal": "#97C2C2", "tan": "#E7E3D5", "red": "#CE4652"
+    },
+    "rules": [
+      "Most body text is black or dark grey",
+      "Orange for titles, bullets, accents",
+      "Teal for section dividers, table headers, ToC page numbers",
+      "Red ONLY for wordmark, footer rule, and hyperlinks",
+      "Tan for subtle backgrounds and alternating table rows"
+    ]
+  },
+  "typography": {
+    "header_font": "Montserrat Bold",
+    "body_font": "Lato (regular, bold, italic)",
+    "serif_font": "Georgia (italic accents)",
+    "logo_font": "Fedra Serif (proprietary, Georgia is the public fallback)"
+  },
+  "type_sizes_pt": {
+    "title_slide_wordmark": 54, "section_divider_title": 60,
+    "slide_title": 24, "subtitle": 14, "body_default": 16, "body_min": 12,
+    "quote": 32, "big_number": 60, "thank_you": 80, "caption": 8, "footer": 10
+  },
+  "voice": {
+    "tone": ["Clear", "Factual", "Hopeful"],
+    "attributes": ["Optimistic", "Impact-Oriented", "Global", "Collaborative", "Thoughtful"],
+    "messaging_rules": [
+      "Simple language; avoid jargon and idioms",
+      "Acknowledge challenges while celebrating progress",
+      "Refer to TFAll as 'a global network' (partners + global organization), never the global organization alone",
+      "DEI considerations inform all messaging and imagery"
+    ]
+  },
+  "imagery": {
+    "policy": [
+      "Real partner photos from the TFAll Flickr library only",
+      "Candid moments — no posed stock photography",
+      "Save as JPEG before insertion (not PNG)",
+      "No AI-generated imagery is permitted, even for internal materials",
+      "No filters; cropping and light brightness/contrast OK"
+    ]
+  },
+  "available_layouts": [
+    "title", "table_of_contents", "section_divider",
+    "one_column", "one_column_with_subtitle",
+    "two_column", "two_column_asymmetric",
+    "three_column", "four_column",
+    "quote", "numbers", "wide_photo", "full_bleed_photo",
+    "portraits", "table", "thank_you"
+  ]
+}

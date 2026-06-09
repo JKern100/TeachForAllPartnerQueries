@@ -1,0 +1,51 @@
+{
+  "source": "Teach For All Brand Book + official 'Insights / Learning Experiences' Google Docs template",
+  "deliverable": "Learning resource document (.docx), uploadable to Google Docs via File -> Open -> Upload",
+  "page": {"size": "US Letter", "width_inches": 8.5, "height_inches": 11, "margins_inches": 1.0},
+  "colors": {
+    "dove_grey":    "#9B9E8F",
+    "charcoal_grey":"#4D4D4D",
+    "black":        "#000000",
+    "orange":       "#DC9951",
+    "teal":         "#97C2C2",
+    "beige":        "#E7E3D5",
+    "red":          "#CE4652",
+    "rules": [
+      "Body text is black; secondary text is dove or charcoal grey",
+      "Orange (#DC9951) for section headings (H1), bullets, and accents",
+      "Teal (#97C2C2) for table header rows, callout-box borders, and quote marks",
+      "Red (#CE4652) ONLY for the wordmark and for hyperlinks (underlined). Hyperlink red must be applied manually.",
+      "Beige (#E7E3D5) for subtle backgrounds; light grey for alternating table rows and panels"
+    ]
+  },
+  "typography": {
+    "header_font": "Montserrat (Bold for titles and headings)",
+    "body_font": "Lato (regular / bold / italic)",
+    "serif_font": "Georgia (italic accents, subtitle, pull quotes)"
+  },
+  "type_styles": {
+    "title":      {"font": "Montserrat", "weight": "bold", "size_pt": 18, "color": "#000000", "line_spacing": 1.0},
+    "subtitle":   {"font": "Georgia", "italic": true, "size_pt": 14, "color": "#9B9E8F", "line_spacing": 1.15},
+    "h1":         {"font": "Montserrat", "weight": "bold", "size_pt": 12, "color": "#DC9951"},
+    "h2":         {"font": "Montserrat", "weight": "bold", "size_pt": 10, "color": "#000000"},
+    "body":       {"font": "Lato", "size_pt": 10, "color": "#000000", "line_spacing": 1.15},
+    "bullet":     {"font": "Lato", "size_pt": 10, "color": "#000000", "marker_color": "#DC9951", "space_after_pt": 6},
+    "quote":      {"font": "Georgia", "italic": true, "size_pt": 18, "color": "#DC9951", "alignment": "center", "marks": "teal #97C2C2"},
+    "quote_attr": {"font": "Lato", "size_pt": 11, "color": "#000000"},
+    "header_brand": {"bold_part": "Teach For All", "bold_color": "#CE4652", "rest": " | A Global Network", "rest_color": "#4D4D4D", "font": "Georgia"},
+    "footer":     {"size_pt": 8, "strapline": "Developing collective leadership to ensure all children can fulfill their potential", "color": "#9B9E8F"}
+  },
+  "blocks": ["section", "callout", "panel", "table", "quote", "color_reference"],
+  "voice": {
+    "tone": ["Clear", "Factual", "Hopeful"],
+    "attributes": ["Optimistic", "Impact-Oriented", "Global", "Collaborative", "Thoughtful"],
+    "messaging_rules": [
+      "Simple language; avoid jargon and idioms",
+      "Acknowledge challenges while celebrating progress",
+      "Refer to TFAll as 'a global network' (partners + global organization), never the global organization alone"
+    ]
+  },
+  "imagery": {
+    "policy": ["Real partner photos (JPEG) only", "No stock photography", "No AI-generated imagery, ever"]
+  }
+}

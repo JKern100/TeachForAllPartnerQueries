@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teach For All Formatter</title>
+<style>
+  :root{
+    --grey:#9B9E8F; --charcoal:#4D4D4D; --black:#222; --orange:#DC9951;
+    --teal:#97C2C2; --beige:#E7E3D5; --red:#CE4652; --panel:#F4F3EE;
+    --line:#e3e1d8; --shadow:0 1px 3px rgba(0,0,0,.08);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#faf9f6;color:var(--black);
+    font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    font-size:14px;line-height:1.5;padding:22px;}
+  .wrap{max-width:680px;margin:0 auto;}
+  .brand{font-family:Georgia,serif;font-size:18px;margin-bottom:2px;}
+  .brand b{color:var(--red)} .brand span{color:var(--charcoal)}
+  h1{font-size:21px;margin:6px 0 2px;font-weight:700}
+  .sub{color:var(--grey);font-style:italic;font-family:Georgia,serif;margin:0 0 18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:16px 18px;margin-bottom:14px;box-shadow:var(--shadow)}
+  .step{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+  .num{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;
+    background:var(--orange);color:#fff;font-size:12px;font-weight:700;flex:0 0 auto}
+  .step h2{font-size:14px;margin:0;font-weight:700}
+  .opts{display:grid;gap:10px}
+  .opts.two{grid-template-columns:1fr 1fr}
+  @media(max-width:520px){.opts.two{grid-template-columns:1fr}}
+  .opt{border:1.5px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer;
+    transition:.12s;background:#fff}
+  .opt:hover{border-color:var(--teal)}
+  .opt.sel{border-color:var(--orange);background:#fff7ee;box-shadow:0 0 0 2px rgba(220,153,81,.18)}
+  .opt.disabled{opacity:.5;cursor:not-allowed}
+  .opt .t{font-weight:700;font-size:13.5px}
+  .opt .d{color:var(--charcoal);font-size:12px;margin-top:2px}
+  .field label{font-weight:700;font-size:13px;display:block;margin-bottom:5px}
+  .field input,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:8px;
+    padding:8px 10px;font:inherit;background:#fff}
+  .field textarea{min-height:54px;resize:vertical}
+  .field+.field{margin-top:12px}
+  .drop{border:1.5px dashed var(--grey);border-radius:9px;padding:16px;text-align:center;
+    background:var(--panel);cursor:pointer;transition:.12s}
+  .drop:hover,.drop.over{border-color:var(--orange);background:#fff7ee}
+  .drop .big{font-weight:700;font-size:14px}
+  .drop .small{font-size:12px;color:var(--charcoal);margin-top:3px}
+  .filechip{display:none;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;
+    background:#fff;border:1.5px solid var(--teal);border-radius:8px;padding:8px 12px;font-size:13px}
+  .filechip.show{display:flex}
+  .filechip .x{cursor:pointer;color:var(--red);font-weight:700;border:none;background:none;font-size:16px;padding:0 4px}
+  .or{display:flex;align-items:center;gap:10px;color:var(--grey);font-size:12px;margin:12px 0}
+  .or:before,.or:after{content:"";height:1px;background:var(--line);flex:1}
+  .row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+  button{font:inherit;font-weight:700;border:none;border-radius:8px;padding:11px 18px;cursor:pointer}
+  .go{background:var(--red);color:#fff;flex:1;min-width:200px}
+  .go:hover{background:#bb3a46}
+  .go:disabled{background:#d6a6ab;cursor:default}
+  .ghost{background:#fff;border:1.5px solid var(--line);color:var(--charcoal);text-decoration:none;
+    display:inline-flex;align-items:center;justify-content:center}
+  .ghost:hover{border-color:var(--charcoal)}
+  .hint{font-size:11.5px;color:var(--grey);margin-top:8px}
+  .warn{font-size:12px;color:var(--red);margin-top:8px;display:none}
+  .warn.show{display:block}
+  .result{display:none}
+  .result.show{display:block}
+  #previewFrame{width:100%;height:520px;border:1px solid var(--line);border-radius:8px;background:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><b>Teach For All</b><span> | A Global Network</span></div>
+  <h1>Formatter</h1>
+  <p class="sub">Pick your options, add your document, and hit Start. No back-and-forth.</p>
+
+  <div class="card">
+    <div class="step"><span class="num">1</span><h2>What are we making?</h2></div>
+    <div class="opts two" data-group="deliverable">
+      <div class="opt" data-val="document"><div class="t">Learning-experience doc</div><div class="d">Branded .docx for Google Docs</div></div>
+      <div class="opt disabled" data-val="deck" title="Coming soon"><div class="t">Slide deck</div><div class="d">Branded .pptx — coming soon</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="num">2</span><h2>How much should I rewrite the content?</h2></div>
+    <div class="opts two" data-group="rewrite_level">
+      <div class="opt" data-val="keep_verbatim"><div class="t">Keep verbatim</div><div class="d">Exact source text</div></div>
+      <div class="opt" data-val="light_polish"><div class="t">Light polish</div><div class="d">Fix typos, tighten</div></div>
+      <div class="opt" data-val="rewrite_for_clarity"><div class="t">Rewrite for clarity</div><div class="d">Restructure, keep meaning</div></div>
+      <div class="opt" data-val="full_rework"><div class="t">Full rework</div><div class="d">Source as a brief</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="num">3</span><h2>Optional details</h2></div>
+    <div class="field"><label>Title / name (leave blank to use the source)</label>
+      <input id="title" placeholder="e.g. Teach For Portugal: Placement Strategy"></div>
+    <div class="field"><label>Subtitle or series (optional)</label>
+      <input id="subtitle" placeholder="e.g. Learning Experiences series"></div>
+    <div class="field"><label>Anything else I should know? (optional)</label>
+      <textarea id="notes" placeholder="e.g. Audience is new partner CEOs; keep it to ~3 pages."></textarea></div>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="num">4</span><h2>Add your document</h2></div>
+    <div class="drop" id="drop">
+      <div class="big">Click to choose a file, or drag it here</div>
+      <div class="small">.pdf · .docx · .pptx · .md · .txt</div>
+    </div>
+    <input type="file" id="file" accept=".pptx,.docx,.pdf,.md,.markdown,.txt" style="display:none">
+    <div class="filechip" id="filechip"><span id="filename"></span><button class="x" id="clearfile" title="Remove">✕</button></div>
+    <div class="warn" id="warn"></div>
+    <div class="or">or paste your content</div>
+    <div class="field"><textarea id="paste" placeholder="Paste the text of your resource here…"></textarea></div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <button class="go" id="go">Start formatting →</button>
+    </div>
+    <p class="hint" id="status">Your choices are saved automatically and remembered next time.</p>
+  </div>
+
+  <div class="card result" id="result">
+    <div class="step"><span class="num">✓</span><h2>Your document is ready</h2></div>
+    <div class="row" style="margin-top:0">
+      <a class="go" id="download" href="#" download>Download .docx</a>
+    </div>
+    <p class="hint">Preview below approximates the fonts; the downloaded .docx renders correctly in Word / Google Docs.</p>
+    <iframe id="previewFrame" title="Preview"></iframe>
+  </div>
+</div>
+
+<script>
+const KEY="tfall_formatter_v1";
+const state={deliverable:"document", rewrite_level:"light_polish"};
+let chosenFile=null;
+
+const $=id=>document.getElementById(id);
+
+try{const s=JSON.parse(localStorage.getItem(KEY)||"{}");Object.assign(state,s);
+  if(s.title)$("title").value=s.title; if(s.subtitle)$("subtitle").value=s.subtitle;
+  if(s.notes)$("notes").value=s.notes;}catch(e){}
+
+function readExtras(){
+  state.title=$("title").value.trim();
+  state.subtitle=$("subtitle").value.trim();
+  state.notes=$("notes").value.trim();
+}
+function save(){readExtras();localStorage.setItem(KEY,JSON.stringify(state));}
+
+function syncUI(){
+  document.querySelectorAll("[data-group]").forEach(g=>{
+    const grp=g.getAttribute("data-group");
+    g.querySelectorAll(".opt").forEach(o=>
+      o.classList.toggle("sel",o.getAttribute("data-val")===state[grp]));
+  });
+}
+
+document.querySelectorAll("[data-group] .opt").forEach(o=>{
+  o.addEventListener("click",()=>{
+    if(o.classList.contains("disabled"))return;
+    const grp=o.closest("[data-group]").getAttribute("data-group");
+    state[grp]=o.getAttribute("data-val");save();syncUI();
+  });
+});
+["title","subtitle","notes"].forEach(id=>$(id).addEventListener("input",save));
+
+function setFile(f){
+  chosenFile=f;
+  if(f){$("filename").textContent=`${f.name} (${(f.size/1024|0)} KB)`;
+    $("filechip").classList.add("show");}
+  else{$("filechip").classList.remove("show");}
+}
+$("drop").addEventListener("click",()=>$("file").click());
+$("file").addEventListener("change",e=>setFile(e.target.files[0]||null));
+$("clearfile").addEventListener("click",()=>{$("file").value="";setFile(null);});
+["dragover","dragenter"].forEach(ev=>$("drop").addEventListener(ev,e=>{e.preventDefault();$("drop").classList.add("over");}));
+["dragleave","drop"].forEach(ev=>$("drop").addEventListener(ev,e=>{e.preventDefault();$("drop").classList.remove("over");}));
+$("drop").addEventListener("drop",e=>{if(e.dataTransfer.files[0])setFile(e.dataTransfer.files[0]);});
+
+$("go").addEventListener("click",async()=>{
+  const btn=$("go");
+  const paste=$("paste").value.trim();
+  if(!chosenFile && !paste){$("status").textContent="Add a file or paste some content first.";return;}
+
+  const fd=new FormData();
+  if(chosenFile){fd.append("file",chosenFile,chosenFile.name);}
+  else{fd.append("file",new Blob([paste],{type:"text/markdown"}),"pasted.md");}
+  fd.append("deliverable",state.deliverable);
+  fd.append("rewrite_level",state.rewrite_level);
+  fd.append("title",$("title").value.trim());
+  fd.append("subtitle",$("subtitle").value.trim());
+  fd.append("notes",$("notes").value.trim());
+
+  btn.disabled=true;const orig=btn.textContent;btn.textContent="Formatting…";
+  $("status").textContent="Parsing, planning, and building — this can take a moment.";
+  try{
+    const res=await fetch("/format",{method:"POST",body:fd});
+    if(!res.ok){
+      let detail="Request failed ("+res.status+")";
+      try{detail=(await res.json()).detail||detail;}catch(e){}
+      throw new Error(detail);
+    }
+    const data=await res.json();
+    $("download").href=data.download_url;
+    $("download").setAttribute("download",data.filename);
+    $("previewFrame").srcdoc=data.preview_html;
+    $("result").classList.add("show");
+    $("status").textContent="Done — your document is ready below.";
+    $("result").scrollIntoView({behavior:"smooth"});
+  }catch(e){
+    $("status").textContent="Something went wrong: "+e.message;
+  }finally{btn.disabled=false;btn.textContent=orig;}
+});
+
+syncUI();
+</script>
+</body>
+</html>
